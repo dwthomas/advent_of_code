@@ -11,3 +11,8 @@ executable(
   'day2',
   'main.cpp',
 )
+
+executable(
+  'part2',
+  'part2.cpp',
+)
